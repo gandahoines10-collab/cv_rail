@@ -10,7 +10,6 @@ body{
     align-items: center;
     margin-left: 25%;
     width: 100%;
-
 }
 .profil{
     background-color: rgba(5, 30, 190, 0.578);
@@ -69,8 +68,7 @@ body{
 .Compétences li{
     list-style: disc;
     margin-bottom: 10px;
-   font-size: 14px;
-    
+    font-size: 14px;
 }
 .Expérience{
     margin-bottom: 20px; 
@@ -132,4 +130,77 @@ body{
     font-size: 14px;
     margin-top: 3px;
     margin-bottom: 10px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+
+/* Tablettes */
+@media screen and (max-width: 1024px) {
+    .cv{
+        margin-left: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .profil,
+    .content{
+        width: 80%;
+    }
+}
+
+/* Mobiles */
+@media screen and (max-width: 768px) {
+    body{
+        padding: 10px;
+    }
+
+    .cv{
+        margin-left: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .profil,
+    .content{
+        width: 100%;
+        padding: 15px;
+    }
+
+    .profil h1{
+        font-size: 20px;
+    }
+
+    .profil h3{
+        font-size: 16px;
+    }
+
+    .apropos p,
+    .Compétences li,
+    .experience-content p,
+    .formation-content p,
+    .Contact p{
+        font-size: 13px;
+    }
+}
+
+/* Très petits écrans */
+@media screen and (max-width: 480px) {
+    .profil img{
+        width: 90px;
+        height: 90px;
+    }
+
+    .profil h1{
+        font-size: 18px;
+    }
+
+    .profil h3{
+        font-size: 14px;
+    }
+
+    .content{
+        padding: 10px;
+    }
 }
